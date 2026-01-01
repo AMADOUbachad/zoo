@@ -1,0 +1,519 @@
+*{
+    scroll-behavior: smooth;
+}
+
+.align_icons{
+    display: flex;
+    justify-content: left;
+}
+
+.align_icons p{
+    padding: 10px 10px;
+    margin: 7px 0px 0px 0px;
+    color: #f0f0f0;
+}
+
+.align_icons p i{
+    padding: 0px 5px;
+    font-size: large;
+    color: #ffffff;
+}
+
+.socials_icons{
+    display: flex;
+    justify-content: right;
+}
+
+.socials_icons i{
+    padding: 0px 5px;
+    font-size: large;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 15px 0px 0px 0px;
+}
+
+header{
+    padding: 10px 0px;
+}
+
+.grande_nav .logo-word{
+   font-size: 30px;
+   font-weight: 700;
+   color: #131313;
+}
+
+.grande_nav .logo-word span{
+    color: #1ea12d;
+}
+
+.logo-word img{
+    width: 50px;
+    height: 50px;
+    margin: -8px 0px 0px 0px;
+    padding: 0px 0px;
+}
+
+.menu_nav{
+    justify-content: flex-end;
+}
+
+.menu_nav ul li{
+    padding: 1px 10px;
+}
+
+.menu_nav ul li a{
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.form-search{
+    border: #303030 1px solid;
+    border-radius: 100px;
+}
+
+.form-search input{
+    border: none;
+    border-radius: 200px;
+    transition: all ease-in 0.5s;
+}
+
+.form-search input:focus{
+    padding: 0px 15px;
+    border-color: #86b6fe00;
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem rgba(13, 109, 253, 0);
+}
+
+.form-search button{
+    border: none;
+    border-radius: 200px;
+    color: #1ea12d;
+}
+
+.form-search button:hover{
+    background-color: black;
+    color: white;
+}
+
+
+main{
+   padding: 0px 0px;
+}
+
+.title_hight{
+    padding: 50px 0px;
+}
+
+.accueil-palace{
+   background: linear-gradient(#00000088, #00000088), url(../images/pexels-pixabay-59989.jpg);
+   background-size: cover;
+   background-position: left;
+   padding: 80px 0px;
+   animation: changimage infinite 20s ease-in-out;
+   animation-fill-mode: forwards;
+}
+
+@keyframes changimage {
+    30%{
+        background: linear-gradient(#00000088, #00000088), url(../images/pexels-pixabay-59989.jpg);
+        background-size: cover;
+        background-position: left;
+    }
+    60%, 100%{
+        background: linear-gradient(#00000088, #00000088), url(../images/landscape-hills-covered-greenery-surrounded-by-sea-cloudy-sky-during-sunset.jpg);
+        background-size: cover;
+        background-position: left;
+    }
+}
+
+.accueil-palace h2{
+    color: white;
+    font-family: Segoe UI Black;
+    font-weight: 700;
+    padding: 10px 0px;
+    line-height: 40px;
+    margin: 70px 0px 0px 0px;
+}
+
+.accueil-palace p{
+    color: white;
+    padding: 10px 0px;
+}
+
+.accueil-palace button{
+    padding: 12px 40px;
+    background-color: #1ea12d;
+    color: white;
+    font-size: large;
+    margin: 15px 0px 0px 0px;
+    border: 2px solid #1ea12d;
+    border-radius: 100px;
+    transition: all 0.7s ease-in;
+}
+
+.accueil-palace button:hover{
+    background-color: #34b844;
+    border: 2px solid #34b844;
+}
+
+
+.content_descript{
+    background-color: #42424213;
+}
+
+.cont_img_desc{
+    padding: 10px 0px;
+}
+
+.case_desc{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.case_desc p{
+    margin: 18px 0px 0px 0px;
+    font-size: 20px;
+    color: #303030;
+}
+
+.case_desc p span{
+    color: #1ea12d;
+    font-weight: 600;
+}
+
+.case_desc img{
+    width: 100px;
+    padding: 20px 20px;
+}
+
+
+.presentation{
+    margin: 10px 0px 0px 0px;
+    padding: 110px 0px;
+}
+
+.presentation .cont_pres{
+    justify-content: space-between;
+}
+
+.presentation .cont_pres h2{
+    color: inherit;
+    padding: 10px 0px;
+    font-family: Segoe UI Black;
+}
+
+.presentation .cont_pres .hr{
+    width: 40px;
+    border: 0px;
+    height: 5px;
+    background-color: #1ea12d;
+}
+
+.presentation .cont_pres img{
+    padding: 8px 8px;
+    border-radius: 20px;
+    transition: 0.3s ease-in;
+    cursor: pointer;
+}
+
+.presentation .cont_pres img:hover{
+    padding: 1px 1px;
+    border-radius: 0px;
+    transition: 0.3s ease-in;
+}
+
+
+.presentation p h6{
+    padding: 10px 0px;
+    color: #1ea12d;
+    font-size: x-large;
+}
+
+
+.nos_poductions{
+    padding: 70px 0px;
+    background-color: #42424213;
+}
+
+.sous_titre{
+    text-align: center;
+    margin: 50px 0px 10px 0px;
+    color: #1ea12d;
+}
+
+.vrai_titre{
+    text-align: center;
+    font-family: Segoe UI Black;
+}
+
+.nos_poductions .content_prod{
+    padding: 40px 0px;
+}
+
+.nos_poductions .content_prod h5{
+    text-align: center;
+    padding: 0px 20px;
+    margin-top: 25px;
+}
+
+.nos_poductions .content_prod .p{
+    padding: 0px 20px;
+    text-align: center;
+    line-height: 30px;
+}
+
+.box-box{
+    margin: 0px 0px 0px 1px;
+    background-color: white;
+    box-shadow: 1px 1px 12px #0707072a;
+    padding: 0px 0px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s ease-out;
+}
+
+.box-box img{
+    padding: 2.5px 2.5px;
+    cursor: pointer;
+}
+
+.box-box:hover{
+    box-shadow: 1px 1px 32px #07070763;
+}
+
+.place_banner{
+    padding: 15px 10px;
+    background: linear-gradient(40deg, #74866900 50%, #1ea12d 50%), url(../images/pexels-pixabay-59989.jpg);
+    background-position: left;
+    background-size: cover;
+}
+
+.flex-places .banner_title{
+    color: #ffffff;
+    padding: 5px 0px;
+}
+
+.flex-places button{
+    padding: 5px 30px;
+    border: 2px #fff solid;
+    background-color: #fff;
+    border-radius: 100px;
+}
+
+.flex-places button h6 i{
+    font-size: 25px;
+    margin: 10px 0px 0px 0px;
+}
+
+.visit_animals{
+    padding: 90px 0px;
+    background-color: #42424213;
+}
+
+.columns-img img{
+    width: 100%;
+    height: 100%;
+    padding: 11px 11px;
+    transition: all 0.3s ease-in;
+    cursor: pointer;
+}
+
+.columns-img img:hover{
+    padding: 2px 2px;
+} 
+
+.img-present .columns-img{
+    overflow: hidden;
+    margin: 20px 0px 0px 0px;
+} 
+
+.btn-img-seemore button{
+    padding: 5px 25px;
+    border: 2px solid #1ea12d;
+    color: #1ea12d;
+    background-color: transparent;
+    transition: all 0.5s ease-in;
+}
+
+.btn-img-seemore button a{
+    text-decoration: none;
+    color: #1ea12d;
+    transition: all 0.5s ease-in;
+}
+
+.btn-img-seemore button a:hover{
+    color: white;
+}
+
+.btn-img-seemore button:hover{
+    background-color: #1ea12d;
+    color: white;
+}
+
+.mini_contact{
+    background: linear-gradient(#00000088, #00000088), url(../images/pexels-frans-van-heerden-631292.jpg);
+    background-size: cover;
+    background-position: left;
+    padding: 30px 0px;
+    text-align: center;
+}
+
+.mini_contact h2{
+    color: #fff;
+    padding: 5px 0px;
+    text-align: center;
+}
+
+.mini_contact input{
+    margin-top: 10px;;
+    padding: 10px 30px;
+    background-color: #fffffff1;
+    border: 0px;
+    border-radius: 100px;
+    outline: none;
+    color: #333333;
+    font-size: large;
+    font-weight: 600;
+}
+
+.mini_contact button{
+    margin-top: 10px;;
+    padding: 10px 30px;
+    background-color: #1ea12d;
+    border: 0px;
+    border-radius: 100px;
+    color: white;
+    font-size: large;
+    font-weight: 600;
+}
+
+footer{
+    padding: 0px 0px;
+    color: #ffffff;
+    font-weight: 700;
+    background-color: #181818;
+    margin: 20px 0px 0px 0px;
+    font-size: large;
+}
+
+footer h3{
+    text-align: left;
+    margin: 4px 0px 0px 0px;
+    font-size: 20px;
+}
+
+footer .hr{
+    width: 65px;
+    border: 0px;
+    height: 4px;
+    margin: 10px 0px 40px 0px;
+    background-color: chocolate;
+}
+
+footer .ul{
+    display: grid;
+    text-align: left;
+    font-weight: 600;
+}
+
+footer .p{
+    font-weight: 400;
+    font-size: large;
+}
+
+footer .ul a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: large;
+    padding: 2px 0px;
+}
+
+footer h6{
+    font-weight: 500;
+    text-align: center;
+    padding: 30px 0px;
+    font-size: 16px;
+    background: black;
+}
+
+footer .parc{
+    text-align: center;
+    margin: 10px 0px 5px 7px;
+    border-radius: 100px;
+    padding: 6px 6px;
+    font-size: 15px;
+    font-weight: 300;
+    background-color: #ffffff23;
+}
+
+
+
+/**** Page d'images ***/
+
+a button{
+    border: 1px solid #1ea12d;
+    padding: 10px 20px;
+    background-color: #1ea12d;
+    color: #ffffff; font-size: large;
+    cursor: pointer;
+    transition: all0.5s ease-in;
+}
+
+a{
+    text-decoration: none;
+}
+
+a button:hover{
+    background-color: #34b844;
+}
+
+/**** Page de contact ***/
+
+
+
+.formulaire{
+    padding: 30px 30px;
+    border: 1px solid #42424238;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+
+.formulaire form input:focus{
+    border-color: #1ea12d;
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem rgba(30, 161, 45, 0.356);
+}
+
+.formulaire form textarea:focus{
+    border-color: #1ea12d;
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem rgba(30, 161, 45, 0.356);
+}
+
+.formulaire .reset{
+    border: 1px solid #cccccc;
+    background-color: #cccccc;
+    padding: 10px 30px;
+}
+
+.formulaire .reset:hover{
+    border: 1px solid #969696;
+    background-color: transparent;
+    padding: 10px 30px;
+}
+
+.formulaire .submit{
+    border: 1px solid #1ea12d;
+    background-color: #1ea12d;
+    color: white;
+    padding: 10px 30px;
+}
+
+.formulaire .submit:hover{
+    border: 1px solid #1ea12d;
+    background-color: #1ea12dd0;
+}
+
+.contact-main{
+    background: url(../images/map-image.png), linear-gradient(#0e0e0e, #0E0E0E);
+}
